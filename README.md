@@ -28,7 +28,7 @@
             left: 50%;
             transform: translateX(-50%); /* Centers horizontally */
             width: 340px; /* Compact, friendly width for desktop/mobile */
-            height: 52px;
+            height: 42px;
             background: rgba(30, 30, 30, 0.9); /* Dark semi-transparent background */
             backdrop-filter: blur(10px); /* Modern 'glassmorphism' effect */
             -webkit-backdrop-filter: blur(10px); /* Safari support */
